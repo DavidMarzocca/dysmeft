@@ -1,0 +1,282 @@
+analysis_id: CMS_ll_Run3
+experiment: CMS
+title: High-mass dileptons in Run 3
+report: CMS-PAS-EXO-25-021
+arXiv: null
+journal: null
+HEPData: null
+status: preliminary
+kind: data
+channel_type: nc
+likelihood_type: poisson
+run: 3
+energy_TeV: 13.6
+luminosity_fb_m1: 283
+years:
+- 2022
+- 2023
+- 2024
+- 2025
+overlap_group: CMS_Run3_NC_ee_mumu
+default: true
+channels:
+- ee
+- mumu
+categories: Years and detector regions summed per lepton flavour
+observables:
+- reconstructed m_ll [GeV]
+mass_edges_GeV:
+- 500
+- 520
+- 540
+- 560
+- 580
+- 600
+- 630
+- 660
+- 690
+- 720
+- 750
+- 780
+- 810
+- 840
+- 870
+- 900
+- 940
+- 980
+- 1020
+- 1060
+- 1100
+- 1150
+- 1200
+- 1250
+- 1300
+- 1350
+- 1400
+- 1450
+- 1500
+- 1550
+- 1600
+- 1650
+- 1700
+- 1750
+- 1800
+- 1850
+- 1900
+- 1950
+- 2000
+- 2100
+- 2200
+- 2300
+- 2400
+- 2500
+- 2600
+- 2700
+- 2800
+- 2900
+- 3000
+- 3200
+- 3400
+- 3600
+- 3800
+- 4000
+- 4400
+- 4800
+- 5200
+- 5600
+- 6000
+labels:
+- ee__m500to520
+- ee__m520to540
+- ee__m540to560
+- ee__m560to580
+- ee__m580to600
+- ee__m600to630
+- ee__m630to660
+- ee__m660to690
+- ee__m690to720
+- ee__m720to750
+- ee__m750to780
+- ee__m780to810
+- ee__m810to840
+- ee__m840to870
+- ee__m870to900
+- ee__m900to940
+- ee__m940to980
+- ee__m980to1020
+- ee__m1020to1060
+- ee__m1060to1100
+- ee__m1100to1150
+- ee__m1150to1200
+- ee__m1200to1250
+- ee__m1250to1300
+- ee__m1300to1350
+- ee__m1350to1400
+- ee__m1400to1450
+- ee__m1450to1500
+- ee__m1500to1550
+- ee__m1550to1600
+- ee__m1600to1650
+- ee__m1650to1700
+- ee__m1700to1750
+- ee__m1750to1800
+- ee__m1800to1850
+- ee__m1850to1900
+- ee__m1900to1950
+- ee__m1950to2000
+- ee__m2000to2100
+- ee__m2100to2200
+- ee__m2200to2300
+- ee__m2300to2400
+- ee__m2400to2500
+- ee__m2500to2600
+- ee__m2600to2700
+- ee__m2700to2800
+- ee__m2800to2900
+- ee__m2900to3000
+- ee__m3000to3200
+- ee__m3200to3400
+- ee__m3400to3600
+- ee__m3600to3800
+- ee__m3800to4000
+- ee__m4000to4400
+- ee__m4400to4800
+- ee__m4800to5200
+- ee__m5200to5600
+- ee__m5600to6000
+- mumu__m500to520
+- mumu__m520to540
+- mumu__m540to560
+- mumu__m560to580
+- mumu__m580to600
+- mumu__m600to630
+- mumu__m630to660
+- mumu__m660to690
+- mumu__m690to720
+- mumu__m720to750
+- mumu__m750to780
+- mumu__m780to810
+- mumu__m810to840
+- mumu__m840to870
+- mumu__m870to900
+- mumu__m900to940
+- mumu__m940to980
+- mumu__m980to1020
+- mumu__m1020to1060
+- mumu__m1060to1100
+- mumu__m1100to1150
+- mumu__m1150to1200
+- mumu__m1200to1250
+- mumu__m1250to1300
+- mumu__m1300to1350
+- mumu__m1350to1400
+- mumu__m1400to1450
+- mumu__m1450to1500
+- mumu__m1500to1550
+- mumu__m1550to1600
+- mumu__m1600to1650
+- mumu__m1650to1700
+- mumu__m1700to1750
+- mumu__m1750to1800
+- mumu__m1800to1850
+- mumu__m1850to1900
+- mumu__m1900to1950
+- mumu__m1950to2000
+- mumu__m2000to2100
+- mumu__m2100to2200
+- mumu__m2200to2300
+- mumu__m2300to2400
+- mumu__m2400to2500
+- mumu__m2500to2600
+- mumu__m2600to2700
+- mumu__m2700to2800
+- mumu__m2800to2900
+- mumu__m2900to3000
+- mumu__m3000to3200
+- mumu__m3200to3400
+- mumu__m3400to3600
+- mumu__m3600to3800
+- mumu__m3800to4000
+- mumu__m4000to4400
+- mumu__m4400to4800
+- mumu__m4800to5200
+- mumu__m5200to5600
+- mumu__m5600to6000
+data_file: yields.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: Figure 1 digitised DY group, top/diboson group and data-driven jets.
+systematics: Independent standard-normal source coordinates on the indicated processes.
+  log_response axes are bin, process, source. The authoritative log_response is in
+  the selected PDF template. yields.npz also stores the default matrix. No CMS PDF
+  systematic in data.
+nuisance_labels:
+- top_diboson
+- jets_ee
+- jets_mumu
+- efficiency_ee
+- efficiency_mumu
+- scale_ee
+- scale_mumu
+- resolution_ee
+- resolution_mumu
+- luminosity
+- dy_higher_order_negative
+- dy_higher_order_positive_residual
+- dy_factorisation_scale
+- dy_renormalisation_scale
+- efficiency_tail_ee
+- efficiency_tail_mumu
+- jets_tail_ee
+- jets_tail_mumu
+sources:
+- https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/index.html
+- https://inspirehep.net/literature/3161109
+- https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/LUM-22-001/
+approximations:
+- All Figure 1 DY-group events, including unresolved photon-initiated and tau feed-down,
+  share the prompt quark-DY EFT/PDF ratio.
+- Unresolved cumulative backgrounds use interval midpoints, with jets conditioned
+  on the chosen total non-DY. Digitisation bounds are stored separately.
+- The 10% top/diboson control-region uncertainty is shared between flavours. A 50%
+  jet rate is independent per flavour. Each is coherent over mass.
+- Signal selection efficiency errors of 4.5% (ee) and 2% (mumu) are proxies for continuum
+  DY, coherent over mass and independent across flavours.
+- Separate scale and resolution coordinates per flavour use signed symmetric log variations
+  from forward-folded SM DY at the selected PDF central member. Their fractional response
+  is fixed as EFT and Hessian coordinates vary. Barrel and endcap variations move
+  together.
+- A shared 1.4% DY luminosity proxy uses the 2022 CMS determination for all years.
+  The top control envelope absorbs its rate effects. Jets use data.
+- Higher-order DY/EW and factorisation/renormalisation scale shapes are proxies modelled
+  on the higher-order uncertainties of CMS EXO-25-001. They use no additional PDF
+  prior. Independent high-mass efficiency and jet extrapolation proxies turn on above
+  1.5 TeV. Finite-MC and local resonance-window terms lack continuum inputs.
+- Inclusive spin-1 efficiencies from CMS Figures A3/A4 divided by simulated Born fiducial
+  acceptance. Equal BB/endcap conditional efficiencies are nominal. The constrained
+  relative efficiency is varied from 0.85 to 1.15 as a sensitivity.
+- Experimental coordinates are independent of Run 2. Sparse-bin confidence regions
+  use asymptotic profile likelihood thresholds.
+file_sha256:
+  CT18NNLO_sym.npz: 74e124219f99f08a5b8b5f5bf8da3ad2fe731ff2bb53d47545ed137afe1765cb
+  PDF4LHC21_40.npz: 4e577a278448bb3f00d02b97e8f527bfad509ecc4bfdc5415b77fda48a549311
+  yields.npz: 3c87155216b686ee9d808ea37a510e8cea02e5e37f0ffae4900cb28080bb6a1b
+sources_sha256:
+  https://inspirehep.net/files/bb6314b1fb56f40a405dc40e18cd1ca4: 4a026c9e8db10bcf7676701a9b0a5ffaf1306fb51eba68dfa60d95ffb7ea944d
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure_001-a.pdf
+  : c5124630bd2a33ddcbea644a47f4d3fdbe0b255f105fc8fd11b38f8f8b7178b3
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure_001-a.png
+  : f483d3b2937275b31745cc2a4d38b5579f3eaa5acac388330b0438d6b8d0ae39
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure_001-b.pdf
+  : 30cc6ee02c28c1eea8d411ded4430b93268a8c8ee5d1ca80fe1f84bbd3235522
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure_001-b.png
+  : df9fe2b69eeb1ab00d90564e51ae4705aa949aec2d2237f4bae61409f7ced843
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure-aux_003.pdf
+  : 43aecc8a787a79aa398849c5f4e9558e4d6cfbde7f3fbaa4bac58e4ea4c7d925
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure-aux_004.pdf
+  : 820212158757f5d250054d19dac762899f9d89c8cf27b9865096e86874b432f6
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure-aux_005.pdf
+  : 4dc08ab6ff23e1d6e523079fcf861790eae0a9ff45db8989c9ba5dbb9dc4c552
+  ? https://cms-results.web.cern.ch/cms-results/public-results/preliminary-results/EXO-25-021/CMS-PAS-EXO-25-021_Figure-aux_006.pdf
+  : 720c4a40e003373d8cf6f8d791f1bb473522e9e7690bd36db0c77b814dc09ed5

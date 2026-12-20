@@ -1,0 +1,225 @@
+analysis_id: CMS_lnu_Run2
+experiment: CMS
+title: Search for new physics in the lepton plus missing transverse momentum final
+  state in proton-proton collisions at sqrt(s) = 13 TeV
+report: CMS-EXO-19-017
+arXiv: '2202.06075'
+journal: JHEP 07 (2022) 067
+HEPData:
+  record: 106058
+  inspire: ins2618188
+  version: 1
+  doi: 10.17182/hepdata.106058.v1
+status: published
+kind: data
+channel_type: cc
+likelihood_type: poisson
+run: 2
+years:
+- 2016
+- 2017
+- 2018
+energy_TeV: 13.0
+luminosity_fb_m1: 138.0
+overlap_group: CMS_Run2_CC_e_mu
+shared_events_with:
+- 1803.11133 (CMS EXO-16-033, the 2016 data combined statistically in this paper)
+- CMS-EXO-19-017 lepton p_T and p_T^miss spectra of the same events
+default: true
+channels:
+- e_nu
+- mu_nu
+categories: Reconstructed m_T spectra of the full 2016-2018 sample, both charges,
+  years summed by CMS
+observables:
+- reconstructed m_T [GeV]
+mt_edges_GeV:
+  e:
+  - 520.0
+  - 560.0
+  - 600.0
+  - 680.0
+  - 760.0
+  - 840.0
+  - 920.0
+  - 1000.0
+  - 1080.0
+  - 1160.0
+  - 1280.0
+  - 1400.0
+  - 1520.0
+  - 1640.0
+  - 1760.0
+  - 1920.0
+  - 2080.0
+  - 2240.0
+  - 2400.0
+  - 2600.0
+  - 2840.0
+  - 7000.0
+  mu:
+  - 513.1429
+  - 611.4286
+  - 709.7143
+  - 808.0
+  - 906.2857
+  - 1004.5714
+  - 1102.8571
+  - 1201.1429
+  - 1299.4286
+  - 1397.7143
+  - 1496.0
+  - 1692.5714
+  - 1889.1429
+  - 2085.7143
+  - 2282.2857
+  - 2478.8571
+  - 2675.4286
+  - 7000.0
+selection:
+  electron: one electron with p_T > 240 GeV (2017-2018), |eta| < 1.40 or 1.57-2.50,
+    m_T >= 520 GeV retained
+  muon: one muon with p_T > 53 GeV, |eta| < 2.4, m_T >= 513.1 GeV retained, at most
+    five jets and no b-tagged leading jet
+  both: no second lepton with p_T > 25 GeV; 0.4 < p_T/p_T^miss < 1.5; Delta phi(l,
+    p_T^miss) > 2.5
+units:
+  observed: events
+  yields: events
+  log_response: log-rate per standard-normal coordinate
+labels:
+- e__mT520.0to560.0
+- e__mT560.0to600.0
+- e__mT600.0to680.0
+- e__mT680.0to760.0
+- e__mT760.0to840.0
+- e__mT840.0to920.0
+- e__mT920.0to1000.0
+- e__mT1000.0to1080.0
+- e__mT1080.0to1160.0
+- e__mT1160.0to1280.0
+- e__mT1280.0to1400.0
+- e__mT1400.0to1520.0
+- e__mT1520.0to1640.0
+- e__mT1640.0to1760.0
+- e__mT1760.0to1920.0
+- e__mT1920.0to2080.0
+- e__mT2080.0to2240.0
+- e__mT2240.0to2400.0
+- e__mT2400.0to2600.0
+- e__mT2600.0to2840.0
+- e__mT2840.0to7000.0
+- mu__mT513.1to611.4
+- mu__mT611.4to709.7
+- mu__mT709.7to808.0
+- mu__mT808.0to906.3
+- mu__mT906.3to1004.6
+- mu__mT1004.6to1102.9
+- mu__mT1102.9to1201.1
+- mu__mT1201.1to1299.4
+- mu__mT1299.4to1397.7
+- mu__mT1397.7to1496.0
+- mu__mT1496.0to1692.6
+- mu__mT1692.6to1889.1
+- mu__mT1889.1to2085.7
+- mu__mT2085.7to2282.3
+- mu__mT2282.3to2478.9
+- mu__mT2478.9to2675.4
+- mu__mT2675.4to7000.0
+data_file: yields.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: HEPData Tables 8-9 total SM split into W boson (rescaled), top, diboson,
+  QCD and Z/gamma* by the CMS Figure 4 stack read from its vector paths.
+systematics: 'Independent standard-normal source coordinates with symmetric log-rate
+  responses on the bin, process (W, top, diboson, QCD, Z) and source axes. The authoritative
+  log_response is in the selected PDF template; yields.npz stores the PDF4LHC21_40
+  matrix. No CMS PDF systematic: the shared project Hessian supplies it.'
+nuisance_labels:
+- luminosity
+- w_higher_order
+- electron_scale
+- electron_efficiency
+- muon_scale
+- muon_efficiency
+- top_normalisation
+- diboson_normalisation
+- qcd_normalisation
+- z_normalisation
+- residual_e
+- residual_mu
+nuisance_sizes:
+  luminosity: 0.024
+  w_higher_order: 4% to 19% between M = 0.2 and 6 TeV, at the W-weighted mean m_T
+    of each bin
+  electron_scale:
+    barrel: 0.001
+    endcap: 0.003
+  electron_efficiency:
+    trigger:
+      barrel: 0.005
+      endcap: 0.011
+    identification: barrel 1-3% for p_T 90-1000 GeV, endcap 2-5% for 90-300 GeV, at
+      p_T = m_T/2
+  muon_scale: relative p_T shift 4% x p_T / 2 TeV above 200 GeV
+  muon_efficiency: 0.02
+  normalisation:
+    top: 0.1
+    diboson: 0.1
+    qcd: 0.5
+    z: 0.1
+  residual: coherent per flavour, closing the quadrature-aggregated HEPData band
+sources:
+- https://arxiv.org/abs/2202.06075
+- https://doi.org/10.17182/hepdata.106058.v1
+- https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-017/index.html
+approximations:
+- Born LO EFT/SM ratios integrated over the reconstructed m_T bin and the lepton |eta|
+  acceptance multiply the CMS W boson yield. Lepton efficiencies, resolution, recoil,
+  p_T^miss, showering and higher-order corrections enter only through the CMS SM yields
+  and are assumed to factorise.
+- Electron bins start at 520 GeV and muon bins at 513.1 GeV, the first native edges
+  above the 2017-2018 electron threshold, so every year contributes with the same
+  Born acceptance. Native CMS bins are merged by a rule using only the SM expectation
+  (>= 7% of the lower edge wide and >= 1.5 expected events; the last bin extends to
+  7 TeV).
+- The CMS W boson stack, including W -> tau nu -> l nu nu feed-down (estimated at
+  1-2% of W at high m_T), is rescaled with the EFT/SM ratio of the observed lepton
+  flavour. Top, diboson, QCD and Z/gamma* -> ll are fixed; their EFT dependence (about
+  1% NC contamination per CMS) is neglected.
+- Process yields are read from the vector paths of CMS Figure 4. The digitised total
+  agrees with the HEPData SM column within its rounding in every bin; one muon bin
+  (1496-1594 GeV) has a 0.014-event stack-boundary inconsistency, kept as readout
+  uncertainty.
+- Luminosity 2.4%, W higher-order 4-19%, electron scale 0.1/0.3% and efficiency, and
+  muon scale follow CMS §6; the muon scale uses a curvature-like 4% at p_T = 2 TeV
+  from the 2017 (assumed for 2016) and 2018 values. Muon efficiency (2%) and top,
+  diboson and Z (10%) and QCD (50%) normalisations are proxies. Pileup, prefiring,
+  p_T^miss and muon resolution are not separate coordinates.
+- A coherent residual per flavour closes the quadrature-aggregated HEPData SM band
+  after removing the explicit sources and the W PDF band of the selected set; its
+  correlation between bins is not published and is taken as coherent.
+- Scalar-tensor interference is odd in cos(theta*) and is retained for both lepton
+  flavours. At fixed longitudinal boost Y, the laboratory cuts on |eta| can accept
+  one of Y + eta* and Y - eta* but reject the other. The electron veto at 1.40 < |eta|
+  < 1.57 is symmetric in eta.
+- The Born EFT/SM ratio omits m_T resolution. An illustrative Gaussian smearing of
+  muon curvature with relative width sigma(q/p_T)/|q/p_T| = 0.06 x p_T/TeV reduces
+  the magnitudes of the last-bin linear and quadratic Clq3_2211 terms by 5.8% and
+  9.6% relative to the Born values. The model neglects recoil and missing-momentum
+  resolution. No nuisance parameter covers this smearing effect.
+- All non-PDF coordinates are independent of the other datasets. The CMS NNPDF3.1
+  PDF uncertainty is not used; the shared proton Hessian vector and its single Gaussian
+  prior replace it.
+- Confidence regions use asymptotic profile likelihood thresholds (3.84146 in 1D,
+  5.99146 in 2D).
+file_sha256:
+  CT18NNLO_sym.npz: 2c639ae25a982ba0b0d6d0c91764dcc20ba7a0f3a7508fbe5a46166dcb0660c5
+  PDF4LHC21_40.npz: df48cfced9f9c3068adc5f6200ef616488a86f279d8bd53b4286e9bcc96c9521
+  yields.npz: b21ede9d9a15d1a7f93091d1ccbf9ae78ae984a4bcdbc4b456bdd8e6df7e2f5a
+sources_sha256:
+  https://arxiv.org/pdf/2202.06075: 6a224950a078a241038a1bc9c3e4c183ea095936bac3797e203ee1ade9355c72
+  https://doi.org/10.17182/hepdata.106058.v1: 4413e5bfdd4221bc8ab3839e15d0d92e5c712186fb9ac344a50f1dca40d6da61
+  https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-017/CMS-EXO-19-017_Figure_004-a.pdf: bd1f57bef45c8483cecb058d84a659700c79e369af2cd896e669ad5cfa982eed
+  https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-19-017/CMS-EXO-19-017_Figure_004-b.pdf: b0e9b289ca7da104af2d95cdebf3ef49c79bf4ee234d5df5abb939bbc11c4ea4

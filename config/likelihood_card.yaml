@@ -1,0 +1,15 @@
+analyses:
+  - ATLAS_ll_Run2
+  - ATLAS_lnu_Run2
+  - ATLAS_tautau_Run2
+  - CMS_ll_Run2
+  - CMS_lnu_Run2
+  - CMS_taunu_Run2
+  - CMS_ll_Run3
+basis: down
+pdf_set: PDF4LHC21_40
+eft_terms: quadratic
+experimental_model: multiplicative
+profile_pdf: true
+profile_experimental: true
+profile_ckm: []   # CKM parameters left floating: any of s12, s13, s23, delta_rad

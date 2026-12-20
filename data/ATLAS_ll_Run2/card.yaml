@@ -1,0 +1,358 @@
+analysis_id: ATLAS_ll_Run2
+experiment: ATLAS
+title: Search for new non-resonant phenomena in high-mass dilepton final states with
+  the ATLAS detector
+report: EXOT-2019-16
+arXiv: 2006.12946v3
+journal: JHEP 11 (2020) 005
+HEPData:
+  record: 94786
+  inspire: ins1802523
+  version: 1
+  doi: 10.17182/hepdata.94786.v1
+status: published
+kind: data
+channel_type: nc
+likelihood_type: poisson
+run: 2
+years:
+- 2015
+- 2016
+- 2017
+- 2018
+energy_TeV: 13.0
+luminosity_fb_m1: 139.0
+overlap_group: ATLAS_Run2_NC_ee_mumu
+shared_events_with:
+- '1903.06248'
+- '2105.13847'
+- single-bin ATLAS CI regions of 2006.12946
+default: true
+channels:
+- ee
+- mumu
+categories: Inclusive reconstructed dilepton mass, one spectrum per flavour
+observables:
+- reconstructed m_ll [GeV]
+mass_edges_GeV:
+- 497.07
+- 516.49
+- 536.66
+- 557.63
+- 579.41
+- 602.04
+- 625.56
+- 650.0
+- 675.39
+- 701.77
+- 729.18
+- 757.67
+- 787.27
+- 818.02
+- 849.97
+- 883.18
+- 917.68
+- 953.52
+- 990.77
+- 1029.5
+- 1069.7
+- 1111.5
+- 1154.9
+- 1200.0
+- 1246.9
+- 1295.6
+- 1346.2
+- 1398.8
+- 1453.4
+- 1510.2
+- 1569.2
+- 1630.5
+- 1694.2
+- 1760.4
+- 1829.1
+- 1900.6
+- 1974.8
+- 2052.0
+- 2132.1
+- 2215.4
+- 2302.0
+- 2391.9
+- 2485.3
+- 2582.4
+- 2683.3
+- 2788.1
+- 2897.0
+- 3010.2
+- 3127.8
+- 3250.0
+- 3376.9
+- 3508.8
+- 3645.9
+- 3788.3
+- 3936.3
+- 4090.1
+- 4249.8
+- 4415.9
+- 4588.4
+- 4767.6
+- 4953.8
+- 5147.3
+- 5348.4
+- 5557.3
+- 5774.4
+- 6000.0
+last_bin_includes_reconstructed_overflow: true
+overflow_convention: The continuum includes reconstructed masses above 6000 GeV in
+  the last displayed bin of each channel. This is an inference from the simulated
+  auxiliary-figure tails. The official single-region tests use the paper's finite
+  6000 GeV ceiling.
+labels:
+- ee__m497.07to516.49
+- ee__m516.49to536.66
+- ee__m536.66to557.63
+- ee__m557.63to579.41
+- ee__m579.41to602.04
+- ee__m602.04to625.56
+- ee__m625.56to650
+- ee__m650to675.39
+- ee__m675.39to701.77
+- ee__m701.77to729.18
+- ee__m729.18to757.67
+- ee__m757.67to787.27
+- ee__m787.27to818.02
+- ee__m818.02to849.97
+- ee__m849.97to883.18
+- ee__m883.18to917.68
+- ee__m917.68to953.52
+- ee__m953.52to990.77
+- ee__m990.77to1029.5
+- ee__m1029.5to1069.7
+- ee__m1069.7to1111.5
+- ee__m1111.5to1154.9
+- ee__m1154.9to1200
+- ee__m1200to1246.9
+- ee__m1246.9to1295.6
+- ee__m1295.6to1346.2
+- ee__m1346.2to1398.8
+- ee__m1398.8to1453.4
+- ee__m1453.4to1510.2
+- ee__m1510.2to1569.2
+- ee__m1569.2to1630.5
+- ee__m1630.5to1694.2
+- ee__m1694.2to1760.4
+- ee__m1760.4to1829.1
+- ee__m1829.1to1900.6
+- ee__m1900.6to1974.8
+- ee__m1974.8to2052
+- ee__m2052to2132.1
+- ee__m2132.1to2215.4
+- ee__m2215.4to2302
+- ee__m2302to2391.9
+- ee__m2391.9to2485.3
+- ee__m2485.3to2582.4
+- ee__m2582.4to2683.3
+- ee__m2683.3to2788.1
+- ee__m2788.1to2897
+- ee__m2897to3010.2
+- ee__m3010.2to3127.8
+- ee__m3127.8to3250
+- ee__m3250to3376.9
+- ee__m3376.9to3508.8
+- ee__m3508.8to3645.9
+- ee__m3645.9to3788.3
+- ee__m3788.3to3936.3
+- ee__m3936.3to4090.1
+- ee__m4090.1to4249.8
+- ee__m4249.8to4415.9
+- ee__m4415.9to4588.4
+- ee__m4588.4to4767.6
+- ee__m4767.6to4953.8
+- ee__m4953.8to5147.3
+- ee__m5147.3to5348.4
+- ee__m5348.4to5557.3
+- ee__m5557.3to5774.4
+- ee__m5774.4to6000
+- mumu__m497.07to516.49
+- mumu__m516.49to536.66
+- mumu__m536.66to557.63
+- mumu__m557.63to579.41
+- mumu__m579.41to602.04
+- mumu__m602.04to625.56
+- mumu__m625.56to650
+- mumu__m650to675.39
+- mumu__m675.39to701.77
+- mumu__m701.77to729.18
+- mumu__m729.18to757.67
+- mumu__m757.67to787.27
+- mumu__m787.27to818.02
+- mumu__m818.02to849.97
+- mumu__m849.97to883.18
+- mumu__m883.18to917.68
+- mumu__m917.68to953.52
+- mumu__m953.52to990.77
+- mumu__m990.77to1029.5
+- mumu__m1029.5to1069.7
+- mumu__m1069.7to1111.5
+- mumu__m1111.5to1154.9
+- mumu__m1154.9to1200
+- mumu__m1200to1246.9
+- mumu__m1246.9to1295.6
+- mumu__m1295.6to1346.2
+- mumu__m1346.2to1398.8
+- mumu__m1398.8to1453.4
+- mumu__m1453.4to1510.2
+- mumu__m1510.2to1569.2
+- mumu__m1569.2to1630.5
+- mumu__m1630.5to1694.2
+- mumu__m1694.2to1760.4
+- mumu__m1760.4to1829.1
+- mumu__m1829.1to1900.6
+- mumu__m1900.6to1974.8
+- mumu__m1974.8to2052
+- mumu__m2052to2132.1
+- mumu__m2132.1to2215.4
+- mumu__m2215.4to2302
+- mumu__m2302to2391.9
+- mumu__m2391.9to2485.3
+- mumu__m2485.3to2582.4
+- mumu__m2582.4to2683.3
+- mumu__m2683.3to2788.1
+- mumu__m2788.1to2897
+- mumu__m2897to3010.2
+- mumu__m3010.2to3127.8
+- mumu__m3127.8to3250
+- mumu__m3250to3376.9
+- mumu__m3376.9to3508.8
+- mumu__m3508.8to3645.9
+- mumu__m3645.9to3788.3
+- mumu__m3788.3to3936.3
+- mumu__m3936.3to4090.1
+- mumu__m4090.1to4249.8
+- mumu__m4249.8to4415.9
+- mumu__m4415.9to4588.4
+- mumu__m4588.4to4767.6
+- mumu__m4767.6to4953.8
+- mumu__m4953.8to5147.3
+- mumu__m5147.3to5348.4
+- mumu__m5348.4to5557.3
+- mumu__m5557.3to5774.4
+- mumu__m5774.4to6000
+data_file: yields.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: ATLAS Auxiliary Figures 5 and 6. Only the DY group takes the quark-DY
+  EFT/PDF ratio. Top, dibosons and electron fakes retain their separate rates.
+systematics: Independent standard-normal log-rate sources. Each template provides
+  the log_response for its central PDF; axes are bin, process, source in yields.npz
+  label order. The yields archive contains the default response and its linearised
+  SM covariance in events squared.
+nuisance_labels:
+- luminosity
+- beam_energy
+- pileup
+- trigger_ee
+- trigger_mumu
+- identification_ee
+- identification_mumu
+- isolation_ee
+- isolation_mumu
+- good_muon
+- energy_scale_ee
+- resolution_ee
+- momentum_scale_mumu
+- resolution_mumu
+- jets_ee
+- dy_qcd_scales
+- dy_alpha_s
+- dy_ew
+- top_qcd_scale
+- diboson_qcd_scale
+approximations:
+- The final continuum bin includes reconstructed overflow based on the terminal steps
+  in the auxiliary MC stacks. HEPData gives a finite display edge and no MC overflow
+  convention. The official signal regions end at 6 TeV.
+- The relative mass shift is conditioned on [-0.5,+0.5] in ee and [-0.5,+1.5] in mumu.
+  The wider upward muon tail is a continuum extrapolation of the published Gaussian
+  and Crystal Ball response. The spin-1 efficiencies and response parameters freeze
+  at 6 TeV.
+- The dimuon response window and the overflow convention of the last bin also change
+  the EFT/SM ratios of the highest dimuon bins, since contact terms fall more slowly
+  with mass than the SM. Relative to a finite last bin with a [-0.5,+0.5] dimuon window,
+  the data guide gives the change of the SM rate only, not that of the EFT/SM ratios.
+  No nuisance coordinate covers these two choices.
+- Three correlated DY theory variations use common truth-mass anchors inferred from
+  the 36.1 fb-1 ee total uncertainties and DY fractions. Their separately folded rates
+  depend on detector and PDF choice. These SM-derived fractional responses also act
+  on the rescaled DY component.
+- The continuum expectation uses the auxiliary stack. ATLAS obtains its official limits
+  by fitting and extrapolating a background function in dedicated control regions.
+- Yields come from vector coordinates. Thirteen total-background bins below the drawing
+  floor use the zero-contact intercept of the published signed LL benchmarks.
+- Censored prompt components use the same-data 1903.06248 plots with a process transfer
+  calibrated in visible bins. Electron jet yields retain the 2006.12946 total. Graphical
+  and transfer bounds are given separately.
+- The final dielectron companion jet layer falls below its own floor. Use the midpoint
+  of the allowed companion diboson interval when deriving this single diboson and
+  jet split.
+- Any photon-initiated yield inside the ATLAS DY group is unresolved. The quark-DY
+  rescaling also acts on this part. Tau feed-down and muon fakes follow the ATLAS
+  omission.
+- Interpolated detector, fake and non-PDF theory variations, rate-only transfers,
+  log symmetrisation and assumed bin, channel and process correlations define a recast
+  systematic model.
+- The non-PDF model omits the mixed photon-PDF correction uncertainty and separate
+  finite simulation statistics. Small sources quoted only as upper bounds use explicit
+  proxies. No count, PDF or control-region fit errors enter the covariance.
+- The uncertainty of reading the figure and the published spread between simulated
+  and fitted SR totals are diagnostics. Neither is assigned an additional Gaussian
+  prior.
+- The 20 ATLAS non-PDF modes (including five theory sources) are independent of CMS
+  modes; their inter-experiment covariance is unavailable. The same proton PDF coordinates
+  and one common Gaussian penalty enter the full fit.
+- The ee continuum gives 15.62 events above 2.20 TeV and 3.62 above 2.77 TeV, compared
+  with auxiliary Table 4 simulation values of 13.3 and 2.9. The auxiliary spectrum
+  is used throughout.
+- Sparse-bin confidence regions use asymptotic profile likelihood thresholds.
+sources:
+- https://arxiv.org/abs/2006.12946
+- https://doi.org/10.17182/hepdata.94786.v1/t6
+- https://doi.org/10.17182/hepdata.94786.v1/t7
+- https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/
+- https://arxiv.org/abs/1903.06248
+- https://doi.org/10.17182/hepdata.88425.v3/t22
+- https://doi.org/10.17182/hepdata.88425.v3/t23
+- https://doi.org/10.17182/hepdata.88425.v3/t24
+- https://heprivet.org/analyses/ATLAS_2019_I1725190/
+- https://arxiv.org/abs/1707.02424
+- https://doi.org/10.1016/j.physletb.2020.135797
+- https://arxiv.org/abs/1408.5243
+- https://doi.org/10.1007/JHEP04%282021%29142
+file_sha256:
+  CT18NNLO_sym.npz: a2591745ace1205009303c9a68266df865b55fd288a5659a51afc667e6728b4e
+  PDF4LHC21_40.npz: caf7cd64318de734d58838db95b395862b3bfab2af5cb004b94d5f31cd857289
+  yields.npz: 6442f0b8d4a50d124d1143013a5a52f462817df5612e9295bb94cef65658d91c
+sources_sha256:
+  https://arxiv.org/pdf/2006.12946v3: 1cfff45fb581dc3120bc6e465ae85f83589bac08873003073cdc4d3bcfe86f38
+  https://www.hepdata.net/record/resource/942330?view=true: 28bd8cf1a8b9da0d4e8cf9fe5ad3bc266b5477879988971c2845d521d6cc89ed
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2016-05/tab_02.pdf: b0f08e7b16349204ace857a29f9d4f8801767dfb6ed6785fbaacf36f8b3df033
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/figaux_05a.pdf: 1374861250da954b8f72717c0c7e79ddf60137b759dfdbbe70377c1ef6463d7f
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/figaux_05b.pdf: 59e52fc2a41bb02b0fc2ddf88392030dd6d9ba9dc8ae00c16cc93ef5650f66bd
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/figaux_06a.pdf: d962e0ebe5b579acec625771e358470668466264abf76ca1dcfcf5078654d778
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/figaux_06b.pdf: 140815080c7b0e695ee3e7ca3aafeb2d2903eba8249171e734d0eb1b7199f2d4
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/tabaux_03.pdf: 82b6f0ef111887df0687646ba955ffd94ae2dc54cfa3455cdd6f024ce5c6694e
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2019-16/tabaux_04.pdf: 98f1412e41d0278c5fdd42f295d081d5bafab75eab2cd2fd7523da88d3c6039b
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2018-08/figaux_01a.pdf: 1ff6c19cba1d37e6242a7ec58e45bde884f54e041bb2778dc1c9d0486cbd36a3
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2018-08/figaux_01b.pdf: 178119c5fdf90e16fce372410bb10ed344dcf3566e0b677e384bada8480c5a9e
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2018-08/tab_02.pdf: 2d5a4afe285ada2baeba4c1a9c2873ad813c06d09310ab66730f833b57fa25e2
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2018-08/tabaux_03.pdf: 0153656286b24fdb14dad2952fb06601a132aa6416e52a2857b6215ce50837b3
+  https://www.hepdata.net/record/data/94786/620511/1: 62da2775e1668996c30f0ecaf084937257c8f648d8d5a568275212905990a2e0
+  https://www.hepdata.net/record/data/94786/620512/1: dda00b6d62c1de18cb15dae0f612e8e8c294e5ccae6507d0e4d268443ba91f9c
+  https://www.hepdata.net/record/data/94786/620513/1: 2c9da3c08721b134d5122025bf2e7c5fbdc7c998f3d9335398e7f4295df66de2
+  https://www.hepdata.net/record/data/94786/620514/1: ac44884464f22ff8dbc65e1ccf1cbf864e9d11fd274ef14dedea420b6adeb886
+  https://www.hepdata.net/record/data/94786/620515/1: ab5daa3a7d40842e9a471e358606847c8079e4fde689be3ed5b36bf010f60513
+  https://www.hepdata.net/record/data/94786/620516/1: f0b669137a4f30520ee417a297ed0b1ad4dfab4637227080b4fa8db385f34d4c
+  https://www.hepdata.net/record/data/94786/620517/1: 6306a9e207769b093799adc9787cb80f669207bdcd2f1ffff4f0e04cdf41027f
+  https://www.hepdata.net/record/data/88425/445237/3: a378edd67061802d91b9b708e82cc4d966686cf76eb19634da976b5323bf5b76
+  https://www.hepdata.net/record/data/88425/445238/3: edd4be3bdfc3ae63bfa1ad461502758c502fb4f6cb6a7076d88f44d8fc96b735
+  https://www.hepdata.net/record/data/88425/445239/3: 8f26edb3df7bca04f96513b86f948b63970beb38ec4c7188114ee2a01f6f342a

@@ -1,0 +1,4 @@
+include AGENTS.md CITATION.cff
+recursive-include docs *.md
+recursive-include examples *.py *.md *.json *.pdf *.png
+recursive-include tests *.py

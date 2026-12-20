@@ -1,0 +1,25 @@
+scheme: G_mu
+scale_GeV: 2000
+electroweak:
+  GF_GeV_m2: 1.1663785e-5
+  mZ_GeV: 91.1879
+  mW_GeV: 80.3625
+  gammaZ_GeV: 2.4955
+  gammaW_GeV: 2.14
+ckm:
+  s12: 0.22517
+  s13: 0.003763
+  s23: 0.04189
+  delta_rad: 1.154
+# One standard deviation below (minus) and above (plus) each central value, PDG Eq. (12.28).
+# Used as independent Gaussian priors for the parameters a card leaves floating (profile_ckm).
+ckm_uncertainty:
+  s12: {minus: 0.00068, plus: 0.00068}
+  s13: {minus: 0.000083, plus: 0.000088}
+  s23: {minus: 0.00069, plus: 0.00081}
+  delta_rad: {minus: 0.025, plus: 0.025}
+sources:
+  GF: https://pdg.lbl.gov/2026/reviews/rpp2026-rev-phys-constants.pdf
+  masses_and_widths: https://pdg.lbl.gov/2026/tables/rpp2026-sum-gauge-higgs-bosons.pdf
+  ckm_eq_12_28: https://pdg.lbl.gov/2026/reviews/rpp2026-rev-ckm-matrix.pdf
+  ckm_eq_12_28_sha256: c6b23ae8572345c3ab739e233ea47a25e879f8534c9021a10e9ca1bd3bb8d433

@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite DYSMEFT, the analyses entering your fit and the PDF set used."
+type: software
+title: DYSMEFT package
+version: "1.0"
+repository-code: "https://github.com/DavidMarzocca/dysmeft"
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: Marzocca
+    given-names: David
+    affiliation: INFN Trieste

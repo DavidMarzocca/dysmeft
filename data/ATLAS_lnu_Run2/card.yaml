@@ -1,0 +1,274 @@
+analysis_id: ATLAS_lnu_Run2
+experiment: ATLAS
+title: Measurement of double-differential charged-current Drell–Yan cross-sections
+  at high transverse masses in pp collisions at sqrt(s) = 13 TeV with the ATLAS detector
+report: STDM-2018-41
+arXiv: '2502.21088'
+journal: JHEP 07 (2025) 026
+HEPData:
+  record: 157918
+  inspire: ins2895869
+  version: 3
+  doi: 10.17182/hepdata.157918.v3
+status: published
+kind: data
+channel_type: cc
+likelihood_type: gaussian
+run: 2
+years:
+- 2015
+- 2016
+- 2017
+- 2018
+energy_TeV: 13.0
+luminosity_fb_m1: 140.0
+overlap_group: ATLAS_Run2_CC_e_mu
+shared_events_with:
+- '1906.05609'
+- STDM-2018-41 double-differential 200-2000 GeV spectra
+- STDM-2018-41 charge-summed or lepton-combined spectra
+default: true
+channels:
+- e_plus
+- e_minus
+- mu_plus
+- mu_minus
+categories: Four separate Born-level single-differential spectra (e+, e-, mu+, mu-)
+  over 200-5000 GeV
+observables:
+- unfolded Born m_T^W [GeV]
+mt_edges_GeV:
+- 200.0
+- 250.0
+- 300.0
+- 350.0
+- 425.0
+- 500.0
+- 600.0
+- 750.0
+- 900.0
+- 1100.0
+- 1400.0
+- 2000.0
+- 5000.0
+fiducial_cuts:
+  lepton_level: Born (pre-QED-radiation)
+  pT_lepton_GeV_min: 65.0
+  pT_neutrino_GeV_min: 85.0
+  abs_eta_lepton_max: 2.4
+  mT_W_GeV_range:
+  - 200.0
+  - 5000.0
+units:
+  observed: fb
+  sm_prediction: fb
+  stat_covariance: fb^2
+  responses: dimensionless fractional shift on prediction
+labels:
+- e_plus__mT200to250
+- e_plus__mT250to300
+- e_plus__mT300to350
+- e_plus__mT350to425
+- e_plus__mT425to500
+- e_plus__mT500to600
+- e_plus__mT600to750
+- e_plus__mT750to900
+- e_plus__mT900to1100
+- e_plus__mT1100to1400
+- e_plus__mT1400to2000
+- e_plus__mT2000to5000
+- e_minus__mT200to250
+- e_minus__mT250to300
+- e_minus__mT300to350
+- e_minus__mT350to425
+- e_minus__mT425to500
+- e_minus__mT500to600
+- e_minus__mT600to750
+- e_minus__mT750to900
+- e_minus__mT900to1100
+- e_minus__mT1100to1400
+- e_minus__mT1400to2000
+- e_minus__mT2000to5000
+- mu_plus__mT200to250
+- mu_plus__mT250to300
+- mu_plus__mT300to350
+- mu_plus__mT350to425
+- mu_plus__mT425to500
+- mu_plus__mT500to600
+- mu_plus__mT600to750
+- mu_plus__mT750to900
+- mu_plus__mT900to1100
+- mu_plus__mT1100to1400
+- mu_plus__mT1400to2000
+- mu_plus__mT2000to5000
+- mu_minus__mT200to250
+- mu_minus__mT250to300
+- mu_minus__mT300to350
+- mu_minus__mT350to425
+- mu_minus__mT425to500
+- mu_minus__mT500to600
+- mu_minus__mT600to750
+- mu_minus__mT750to900
+- mu_minus__mT900to1100
+- mu_minus__mT1100to1400
+- mu_minus__mT1400to2000
+- mu_minus__mT2000to5000
+data_file: measurements.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: Exact numerical DYTurbo CT18NNLO (NNLO QCD + additive NLO EW) Born-level
+  fiducial cross sections from HEPData v3 lep_physical_{plus,minus}_mtw, converted
+  from pb/GeV to bin-integrated fb. The quark-DY CC EFT/PDF ratio scales the full
+  fiducial cross section in every bin.
+systematics: 'Multivariate Gaussian likelihood with statistical covariance (diagonal
+  data, signal MC, background MC, and DYTurbo integration variances plus shared DYTurbo
+  MC-stat covariance between e and mu of the same charge) and 84 independent unit-Gaussian
+  correlated nuisance coordinates: 80 named HEPData experimental sources (34 common,
+  32 electron-only, 14 muon-only), coherent 0.83% Luminosity, and 3 coherent DYTurbo
+  non-PDF theory sources (Scale, alpha_s, one-sided EW). Signs, asymmetries and one-sided
+  shifts are preserved via C^2 quintic-linear interpolation. The HEPData DYTurbo PDF
+  error column is excluded from the experimental nuisances so proton PDFs enter once
+  through the shared project Hessian.'
+nuisance_labels:
+- Alternative MC unf. unc.
+- Basic unf. unc.
+- $E_T^{miss}$ SoftTrk Scale
+- $E_T^{miss}$ SoftTrk ResoPara
+- $E_T^{miss}$ SoftTrk ResoPerp
+- JER DataVsMC MC16
+- JER EffectiveNP 1
+- JER EffectiveNP 2
+- JER EffectiveNP 3
+- JER EffectiveNP 4
+- JER EffectiveNP 5
+- JER EffectiveNP 6
+- JER EffectiveNP 7rest
+- JES EtaIntercalib Model
+- JES Flavor Composition
+- JES Flavor Response
+- JES Pileup OffsetMu
+- JES Pileup OffsetNPV
+- JES Pileup RhoTopology
+- Pileup
+- $t\bar{t}$ FSR
+- $t\bar{t}$ $p_T$-hard
+- $t\bar{t}$ hadronization
+- $t\bar{t}$ hdamp
+- RW inverted setup 2D
+- RW Fixed order vs PS $p_T(t)$
+- RW Fixed order vs PS $m(t\bar{t})$
+- $t\bar{t}$ NNPDF
+- tW Diagram Removel
+- tW DS hdamp
+- Norm. $W\rightarrow\tau\nu$ by 5%
+- Norm. Z by 5%
+- Norm. Single top by 4%
+- Norm. Diboson by 6%
+- Electron Scale Zee (syst.)
+- Electron Scale S12
+- Electron Scale PS B12
+- Electron Scale MATID
+- Electron Scale MATCRYO
+- Electron Scale L1GAIN
+- Electron Scale L2GAIN
+- Electron Scale LARELECUNCONV
+- Electron Scale LARCALIB
+- Electron Scale PS
+- Electron Eff. ChargeMisID (stat.)
+- Electron Eff. ChargeMisID (syst.)
+- Electron Eff. Isol
+- Electron Eff. ID High-$p_T$ Eta1
+- Electron Eff. ID High-$p_T$ Eta2
+- Electron Eff. ID High-$p_T$ Eta3
+- Electron Eff. ID High-$p_T$ Eta4
+- Electron Eff. ID High-$p_T$ Eta5
+- Electron Eff. ID High-$p_T$ Eta6
+- Electron Eff. ID High-$p_T$ Eta7
+- Electron Eff. ID High-$p_T$ Eta9
+- Electron Eff. ID High-$p_T$ Eta10
+- Electron Eff. ID High-$p_T$ Eta11
+- Electron Eff. ID High-$p_T$ Eta12
+- Electron Eff. ID SIMP 3
+- Electron Eff. ID SIMP 4
+- Electron Eff. ID SIMP 11
+- Electron Eff. ID SIMP 15
+- Multijet Electron $E_T^{miss}$
+- Multijet Electron mix$E_T^{miss}$
+- Multijet Electron Shape
+- Multijet Electron MC scaling
+- Muon Resolution MS
+- Muon Scale
+- Muon SF Identification Syst
+- Muon SF Isolation Syst
+- Muon SF Trigger Syst
+- Bad Muon Veto
+- Muon Sagitta Global
+- Muon Sagitta PTextra
+- MJ MU $E_T^{miss}$
+- MJ MU d0cut
+- MJ MU MC Scaling
+- MJ MU jet mult
+- MJ MU Shape
+- MJ MU dphi
+- Luminosity
+- DYTurbo_Scale
+- DYTurbo_alpha_s
+- DYTurbo_EW
+approximations:
+- 'The single-differential 48-bin spectra (200-5000 GeV) are used instead of the double-differential
+  ones (200-2000 GeV): they cover the 2000-5000 GeV tail, and the 1D 2000-5000 GeV
+  bin cannot be appended to the 2D unfolding without joint migration and correlation
+  inputs.'
+- The central SM fiducial cross section uses the published DYTurbo CT18NNLO (NNLO
+  QCD + additive NLO EW) spectrum with R_I(0,0) = 1 for both public PDF sets; the
+  LO-level central shift PDF4LHC21_40 / CT18NNLO varies from -0.1% to +8.3% across
+  bins.
+- Photon-induced / QED PDF effects (CT18qed shifts the SM rate downward by up to 3%
+  at the highest m_T^W per ATLAS §9.1) are not modelled as a separate component.
+- Fixed-order LO parton-level CC templates (mu_F = sqrt(s_hat)) assume common higher-order
+  QCD/EW K-factors for SM and EFT.
+- Following ATLAS §9.2, the statistical covariance omits unavailable bin-to-bin unfolding
+  statistical correlations while retaining shared DYTurbo MC-integration covariance
+  between e and mu of the same charge.
+- One-sided HEPData sources (13 of 84 nuisances, including DYTurbo_EW and two-point
+  MC comparisons) preserve their exact published one-sided shifts rather than symmetric
+  mirroring.
+- ATLAS §6.4 validated the two-iteration Bayesian unfolding against Sherpa vs Powheg+Pythia,
+  W+/W- cross-unfolding, and linear m_T^W reweightings of +/-20% and +/-50% at low
+  m_T^W; the unfolding response to large high-m_T^W EFT tail deformations is not directly
+  tested by those checks and remains a limitation.
+- Experimental nuisances of ATLAS_lnu_Run2 (140 fb^-1, 0.83% lumi) are independent
+  of ATLAS_ll_Run2 (139 fb^-1, 1.7% lumi) and CMS datasets; inter-analysis experimental
+  covariances are unavailable, while the proton PDF Hessian vector and Gaussian prior
+  are shared once.
+- One residual PDF variation of the subtracted top-quark background (the source $t\bar{t}$
+  NNPDF) remains among the 80 HEPData systematics and is uncorrelated with the DY
+  signal Hessian.
+- 'ATLAS estimates the backgrounds with one prompt lepton (Z -> ll, W -> tau nu and
+  Z -> tau tau with a leptonic tau decay, diboson, top) from SM simulation and subtracts
+  them before unfolding. They therefore stay at their SM values for every coefficient:
+  an operator with tau indices, or one imposed on all lepton flavours, does not change
+  the subtracted W -> tau nu -> l nu nu feed-down, and neutral-current contact terms
+  do not change the subtracted Z -> ll.'
+- Confidence regions use asymptotic profile-likelihood Delta chi^2 thresholds (3.84146
+  in 1D, 5.99146 in 2D).
+sources:
+- https://arxiv.org/abs/2502.21088
+- https://doi.org/10.17182/hepdata.157918.v3
+- https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/
+- https://heprivet.org/analyses/ATLAS_2025_I2895869/
+file_sha256:
+  CT18NNLO_sym.npz: de53d84a2b6a29095cb161ebb4d1a4d19358a8b98ae44b7b56ed15cff7b6f572
+  PDF4LHC21_40.npz: a11ff93d9118eaffc99f21a57c4b1017fa5398e7ee9b7764edc13be89eeec741
+  measurements.npz: 928b234abcc43ea934f450f5d0524240d672832cafa7c0e9015ca3aeb1e5196b
+sources_sha256:
+  https://arxiv.org/pdf/2502.21088: 935d5809941499a4284b731cbacf8bda1227d6b389a3dd694785090806badde9
+  https://www.hepdata.net/download/submission/ins2895869/3/yaml: 67af6cd6fd528eb1d766695391a02bbb3fde7a70ac99a8e25c00602f72cfd59c
+  https://heprivet.org/analyses/ATLAS_2025_I2895869/: 0faa793711536dc07859ef10190d256a1893523c48a4b1aeef72d5949c5f0de7
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/tab_01.pdf: 262e09ae1c73809cf2fa4f550e2e7cbed0db6b9a41853807fe85aa44d8f602d4
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/tab_02.pdf: e3bbe2d65939a062d050559e39ae745d6014b5ecd9546150489665f48cc37c97
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/tab_03.pdf: 82e2e1728c428b0d15d146b368e1307c12ad6c33731cf219685d737159e4d5bd
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/tabaux_01.pdf: 1467f83d2e62ba6a18f4d9a5085125396a43ab02503a4d07f7c2ee460a2c35a6
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/figaux_10a.pdf: fcf355b596559cd25facb09fa2355c530d32bcb85c1c9b65dc59e8ae7cb4b8d0
+  https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/STDM-2018-41/figaux_10b.pdf: 7f1563e6d7820b9e9a3210d752a05f1ef2487a6aeeeb0046a5c9a5990b43cac4

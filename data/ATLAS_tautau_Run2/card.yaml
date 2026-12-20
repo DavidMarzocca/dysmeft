@@ -1,0 +1,328 @@
+analysis_id: ATLAS_tautau_Run2
+experiment: ATLAS
+title: A measurement of the high-mass tau-tau production cross-section at sqrt(s) = 13 TeV with the ATLAS
+  detector and constraints on new particles and couplings
+report: EXOT-2022-42
+arXiv: '2503.19836'
+journal: JHEP 10 (2025) 054
+HEPData:
+  record: 155470
+  inspire: ins2905252
+  version: 2
+  doi: 10.17182/hepdata.155470.v2
+status: published
+kind: data
+channel_type: nc
+likelihood_type: gaussian
+run: 2
+years:
+- 2015
+- 2016
+- 2017
+- 2018
+energy_TeV: 13.0
+luminosity_fb_m1: 140.0
+overlap_group: ATLAS_Run2_tautau
+shared_events_with:
+- '2002.12223'
+- EXOT-2022-42 detector-level b-jet categories
+default: true
+channels:
+- tau_had tau_had
+observables:
+- unfolded particle-level visible di-tau mass m_tautau^vis [GeV]
+mvis_edges_GeV:
+- 100
+- 145
+- 160
+- 175
+- 205
+- 235
+- 275
+- 315
+- 355
+- 395
+- 455
+- 515
+- 635
+overflow: last bin integrates m_vis > 635 GeV (fb)
+fiducial_cuts:
+  taus: exactly two prompt hadronically decaying taus, opposite charge
+  visible_pT_GeV_min: 20.0
+  abs_eta_visible_max: 2.47
+  excluded_abs_eta:
+  - 1.37
+  - 1.52
+  leading_subleading_pT_GeV_min:
+  - 90.0
+  - 60.0
+  m_vis_GeV_min: 100.0
+  jets: inclusive
+units:
+  observed: fb
+  sm_prediction: fb
+  dy_prediction: fb
+  stat_covariance: fb^2
+  response_up: dimensionless fractional shift on the prediction
+  absolute_response: fb
+data_file: measurements.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: HEPData Table 1 MEPS@NLO total (Sherpa 2.2.11 DY, top, single top, diboson, H->tautau);
+  the Sherpa Drell-Yan curve of Figure 6 is rescaled by R, the residual is fixed.
+systematics: 'Gaussian likelihood: statistical covariance = HEPData Table 3 (diagonal) + MEPS@NLO MC statistics;
+  53 additive nuisances, one per systematic source of HEPData Table 1, each fully correlated between bins
+  (their summed squares equal the Table 4 diagonal to 7e-07; bin-to-bin correlations 0.42 to 1, median
+  0.80); one coherent additive MEPS@NLO scale nuisance (average of the two sides); luminosity 0.83% relative.
+  With the MEPS@NLO PDF uncertainty as a further coherent source this is ATLAS''s own construction and
+  gives chi2 = 8.90 for 13 bins, p = 0.780 (published: 0.78). PDF dependence only through the shared Hessian
+  prior.'
+nuisance_labels:
+- luminosity
+- TAUS_TRUEELECTRON_EFF_ELEBDT_STAT_err
+- TAUS_TRUEHADTAU_EFF_ELEOLR_TOTAL_err
+- TAUS_TRUEHADTAU_EFF_RECO_TOTAL_err
+- TAUS_TRUEHADTAU_EFF_RNNID_1PRONGSTATSYSTPTGE40_err
+- TAUS_TRUEHADTAU_EFF_RNNID_3PRONGSTATSYSTPTGE40_err
+- TAUS_TRUEHADTAU_EFF_RNNID_HIGHPT_err
+- TAUS_TRUEHADTAU_EFF_RNNID_SYST_err
+- TAUS_TRUEHADTAU_EFF_TRIGGER_STATDATA161718_err
+- TAUS_TRUEHADTAU_EFF_TRIGGER_STATMC161718_err
+- TAUS_TRUEHADTAU_EFF_TRIGGER_SYST161718_err
+- TAUS_TRUEHADTAU_SME_TES_DETECTOR_Barrel_HighPt_err
+- TAUS_TRUEHADTAU_SME_TES_DETECTOR_Barrel_LowPt_err
+- TAUS_TRUEHADTAU_SME_TES_DETECTOR_Endcap_HighPt_err
+- TAUS_TRUEHADTAU_SME_TES_DETECTOR_Endcap_LowPt_err
+- TAUS_TRUEHADTAU_SME_TES_INSITUEXP_err
+- TAUS_TRUEHADTAU_SME_TES_INSITUFIT_err
+- TAUS_TRUEHADTAU_SME_TES_MODEL_CLOSURE_err
+- TAUS_TRUEHADTAU_SME_TES_PHYSICSLIST_err
+- FAKES_ErrorTotal_err
+- EG_RESOLUTION_ALL_err
+- EG_SCALE_ALL_err
+- JET_EffectiveNP_Mixed2_err
+- JET_EtaIntercalibration_TotalStat_err
+- JET_Pileup_RhoTopology_err
+- MUON_SCALE_err
+- JET_EffectiveNP_Modelling1_err
+- JET_EffectiveNP_Modelling2_err
+- JET_EffectiveNP_Modelling3_err
+- JET_EffectiveNP_Statistical2_err
+- JET_EtaIntercalibration_Modelling_err
+- JET_EtaIntercalibration_NonClosure_2018data_err
+- JET_Flavor_Composition_err
+- JET_Flavor_Response_err
+- JET_JER_DataVsMC_MC16_err
+- JET_JER_EffectiveNP_1_err
+- JET_JER_EffectiveNP_6_err
+- JET_JER_EffectiveNP_10_err
+- JET_JER_EffectiveNP_11_err
+- JET_JER_EffectiveNP_12restTerm_err
+- JET_JER_EffectiveNP_2_err
+- JET_JER_EffectiveNP_3_err
+- JET_JER_EffectiveNP_4_err
+- JET_JER_EffectiveNP_5_err
+- JET_JER_EffectiveNP_7_err
+- JET_JER_EffectiveNP_8_err
+- JET_JER_EffectiveNP_9_err
+- JET_Pileup_OffsetMu_err
+- JET_Pileup_OffsetNPV_err
+- MUON_ID_err
+- MUON_MS_err
+- Modelling
+- Fakes
+- Unfolding
+- MEPS@NLO scale
+labels:
+- tautau__mvis100to145
+- tautau__mvis145to160
+- tautau__mvis160to175
+- tautau__mvis175to205
+- tautau__mvis205to235
+- tautau__mvis235to275
+- tautau__mvis275to315
+- tautau__mvis315to355
+- tautau__mvis355to395
+- tautau__mvis395to455
+- tautau__mvis455to515
+- tautau__mvis515to635
+- tautau__mvis635toinf
+approximations:
+- LO five-flavour quark Drell-Yan (QED<=2, at most one contact insertion) generated with MadGraph5 3.5.3
+  and the project UFO, showered, hadronised and tau-decayed with Pythia 8.312 (default tune, ISR/FSR/MPI
+  on); the EFT/PDF ratio R is applied to the MEPS@NLO Drell-Yan component and SM higher orders factorise
+  bin by bin.
+- 'Tau helicities: every generated event is decayed by Pythia in each of the four (tau-, tau+) helicity
+  configurations (TauDecays:externalMode = 0 with the helicities fixed in the event record) and each configuration
+  is weighted with its tree-level squared helicity amplitude, summed over quark helicities. The helicity
+  that MadGraph writes in the event record is not used (with MadGraph''s default helicity sum it does
+  not follow the squared amplitudes). Transverse tau spin correlations are neglected: their effect on
+  the fiducial rate, measured against an exact spin-density-matrix reference with forced tau -> pi nu
+  decays (maximal analysing power) and shower/MPI off, is -0.62% +- 0.35% (SM) and at most 0.18% +- 0.13%
+  in absolute value for eight EFT structures; no per-bin transverse-spin uncertainty is available for
+  the full decay mix with shower.'
+- 'Generated density: the event weights use the helicity-summed density of the generated events, normalised
+  to the analytic LO cross section in strata of m_tautau, quark channel, cos(theta) and |y| (MadEvent''s
+  unweighting removes up to 12% of the events at cos(theta) -> -1 in the SM samples). After the normalisation
+  the weighted events reproduce the analytic cross sections of the two generation points to 1.0001 +-
+  0.0011 and 1.0000 +- 0.0010 in total, within 1.3% in 28 cos(theta) bins and 0.3% in six |y| bins (all
+  within 1.7 statistical standard deviations). Without the strata the SM reference changes by at most
+  0.31% and the predictions at eight EFT points by at most 0.6% per bin.'
+- Massless quarks; vector interference between opposite lepton chiralities (<= 1.2e-3 at sqrt(s) = 100
+  GeV, falling as m_tau^2/s) is stored as 26 cross monomials, at most 0.6% of the geometric mean of the
+  two squares and 1e-5 in the overflow.
+- Drell-Yan component read from the vector Figure 6 of the paper (readout precision 2e-5); the figure's
+  SM totals exceed HEPData by a common additive non-DY component (1.6-3.4%), so the DY curve is used in
+  absolute terms.
+- Photon-induced tau pairs are absent from the ATLAS predictions and carry no semileptonic dependence;
+  not rescaled.
+- 'Experimental systematics: one additive nuisance per source of HEPData Table 1 (53 sources), each fully
+  correlated between bins. HEPData gives unsigned shifts, so every source moves all bins in the same direction;
+  sources that migrate events between bins (energy scales, unfolding) are therefore more correlated here
+  than in reality. This is the construction of ATLAS''s own particle-level chi2 (Contur) and reproduces
+  its SM p-value (0.780 against the published 0.78, with the MEPS@NLO PDF uncertainty as a further coherent
+  source). The fake-background uncertainty appears twice in Table 1 (FAKES_ErrorTotal_err and Fakes, identical)
+  and both entries are kept, as in the ATLAS total (Table 4 diagonal). Table 4 itself is the outer product
+  of the total systematic errors (rank one) and is not used.'
+- 'MEPS@NLO scale uncertainty: one coherent additive nuisance, symmetrised as the average of its two sides,
+  as in the ATLAS construction; the MEPS@NLO MC statistics are added to the diagonal of the statistical
+  covariance. Neither scales with R.'
+- No template uncertainty is included in the covariance. At the 95% endpoints of the 18 diagonal tau-coefficient
+  directions, the template MC uncertainty on R (20-subset jackknife) is at most 0.26% for first-generation
+  quarks and reaches 2.5% for b quarks in the overflow bin.
+- Luminosity uncertainty of 0.83% added as one relative source (absent from the HEPData uncertainties);
+  no cross-dataset correlations.
+- Overlap with ATLAS_ll_Run2 and ATLAS_lnu_Run2 assumed zero (two identified hadronic taus required).
+- The paper's particle-level definition is used (prompt, opposite-sign taus); it differs from the Rivet
+  4.1.5 routine in 0.5% of selected SM events.
+sources:
+  hepdata: https://doi.org/10.17182/hepdata.155470.v2
+  paper: https://arxiv.org/abs/2503.19836
+  figure_6: https://atlas.web.cern.ch/Atlas/GROUPS/PHYSICS/PAPERS/EXOT-2022-42/
+  rivet: https://rivet.hepforge.org/analyses/ATLAS_2025_I2905252
+template_pdf:
+  PDF4LHC21_40:
+    name: PDF4LHC21_40
+    members: 41
+    DataVersion: 1
+    ErrorType: symmhessian
+    ErrorConfLevel: null
+    lhapdf: 6.5.5
+    force_positive: 0
+    file_sha256:
+      PDF4LHC21_40.info: 848a9b5e01c2032bd5d39d52ff9acdd7875fe9c0573af7be185a3defbefc5274
+      PDF4LHC21_40_0000.dat: 045fef13376a6fa147c0a8c3a785f3e7418e9e6fa15957cf7008799b2a375e55
+      PDF4LHC21_40_0001.dat: 0d5d3d1f4025afa2ea8773f478b541b6898bd7a62c616fbc3e92a17bc2d45840
+      PDF4LHC21_40_0002.dat: e603188abe2a41a2b79b7c07e7a1435a4ac832734547a966d0ad246738f52cf0
+      PDF4LHC21_40_0003.dat: 77f3aa045c06c9e75ef4596bb99b7b0bfe19340bbe1db4ca4bf53baf814986a7
+      PDF4LHC21_40_0004.dat: a276f5d9466e229a154a0b5960334242e790f498b7deae9c7d73bd58dce60350
+      PDF4LHC21_40_0005.dat: 1783e22dc0a53b62fc54db278fabdef88844265e14ce5e2791069aa780f81a8c
+      PDF4LHC21_40_0006.dat: 9cff66ac08fd92cca4a78f49d71161228a3459cce2c0fe3f26a3cf3295d1b7b9
+      PDF4LHC21_40_0007.dat: 5c7766e1b57dcfa73230bbe6c02aed8488ede7645caab7d3c77c6a92d5dd9ec4
+      PDF4LHC21_40_0008.dat: 59a5cae617725fc87ba64aa7427e6b48f3f0259215407ca99f42cdf00d374284
+      PDF4LHC21_40_0009.dat: 14d5c46f1de65ca9f8d7cfa574895061a51d770718b111090d32b5b39ed8f1cd
+      PDF4LHC21_40_0010.dat: 1af1480b7ea24f336dde86a9e728cb72d6d315b10474bffe8c9c382dbae13adf
+      PDF4LHC21_40_0011.dat: cb25c4b26909469a123930c31942c5fe7411b0a965349a223868e142ae0c9153
+      PDF4LHC21_40_0012.dat: 320dcdc5affea7e4d6f97d19b39e75b4c6edc5c24ab042a761345fc88c0430b3
+      PDF4LHC21_40_0013.dat: df019a8a501dd48acc4e6efa4a7cc2be75b9e2200806ed7291675778e4782a11
+      PDF4LHC21_40_0014.dat: 707c806e1274ca0d162478e07077e3ac4376635cb2572420fccad3ce27e66c25
+      PDF4LHC21_40_0015.dat: 5e42a3cf6bf29ef5fdf9c96de08bb2e9aed43ee63615e2522d23b2d846cf82bd
+      PDF4LHC21_40_0016.dat: 05a4fba8edac91c3aabe07467d2c52ebf6f58b10f6353889f7b5eb3ae4c94ad6
+      PDF4LHC21_40_0017.dat: 073a7c28309c46573f890240203d3d0de11d1c3e063c900d6b655d41b93acd5d
+      PDF4LHC21_40_0018.dat: 44c1b4b870b937b076c00c6ef24daafcd81b79418f0162d08301783f023361c9
+      PDF4LHC21_40_0019.dat: bbd11e5429e3f2087a691e8670e41379b5df45f6febcaa0611a86a91123a2e2c
+      PDF4LHC21_40_0020.dat: 9379f7458fe9e7aacc0588cb6d59fcf810e0c3297b228db94d270286cf51e0e5
+      PDF4LHC21_40_0021.dat: 3cbcee15ad9abc6114e5a441c9ad66e6c9c401535e7b5fe74cd12fc3ddf11f1e
+      PDF4LHC21_40_0022.dat: 6915b81d88525eee38aa54b60d2a93835042d009d438b0cbe1430b78be8c559a
+      PDF4LHC21_40_0023.dat: f2e6ee54022d5eb4bfd3db57fa0b27e219e0c9c40ce1371cbf2bb166b8843223
+      PDF4LHC21_40_0024.dat: 97a130829fd3a0933594b6615f91cdf7d0393cfca4e52f8e30247ed741bfac9b
+      PDF4LHC21_40_0025.dat: f2fd2048a9db0beebc2118b421219b1a576bd267e7c80c4785dcd61e9a328aad
+      PDF4LHC21_40_0026.dat: 91a19b13b259e964c8c27f9b6e52e548f644f05b9075f449d30470c3c75120a8
+      PDF4LHC21_40_0027.dat: 19054293c7664b567584f0a7d7e23a7cb32163f7658e8084684d41e7444158fc
+      PDF4LHC21_40_0028.dat: 5003b95bb67b72baadb09f5a4999eacbef5d723f811ea1b00893b2f02d6db615
+      PDF4LHC21_40_0029.dat: b0b52b5856ad48de9fd84587ddf9138da50520c560a958ec98a3189fb92f713d
+      PDF4LHC21_40_0030.dat: d991c506dfafebabc687e3cb9ec762c906b190e74d274e90fab482aa794678aa
+      PDF4LHC21_40_0031.dat: e27dee4e5fc214860fe89d3796d77d237016447b61c1cd575addc0515e74db4d
+      PDF4LHC21_40_0032.dat: e8ba8c3d43ea2307e85600cc27edebf723bdfb565a9fa887c8147de4187e8223
+      PDF4LHC21_40_0033.dat: f7a938cdb086f5947e1edaf67fd6bb5f4d0ff3c4bd521c840f80a239a33f17a0
+      PDF4LHC21_40_0034.dat: 3949a896507f454a8b086c43e3589f39ea3716b70bda59f25c7459da7e6080d1
+      PDF4LHC21_40_0035.dat: e66acc98a99e36bc8caf1e690c408b580de560c1aaed542a405819a8a79d2a5a
+      PDF4LHC21_40_0036.dat: f99abfaf0dc2a5ecbbc3a810f0ae675b87db4983a56d8450f4f323391d361e56
+      PDF4LHC21_40_0037.dat: fa42201213a6a5056468a7a9aef304c9c7b0685f192c3ba781e240e7f7e82ab6
+      PDF4LHC21_40_0038.dat: a465e11450cf9c74574a38267d163ab99f2de6940221c733babe74a5c25c6e6f
+      PDF4LHC21_40_0039.dat: 98c75a007f3e97abff92b44d922e2d71fa4a8760440b01ec47742a2e78e5b06d
+      PDF4LHC21_40_0040.dat: 6f920dbc30ee0d3dd22512f62b419fa78120829dc54f5ba213a7250c4e0de4f3
+  CT18NNLO_sym:
+    name: CT18NNLO
+    members: 59
+    DataVersion: 1
+    ErrorType: hessian
+    ErrorConfLevel: 90
+    lhapdf: 6.5.5
+    force_positive: 0
+    file_sha256:
+      CT18NNLO.info: 4f545804841ab178cf6887a14b9f7136c503347b4aff35c2ecd015755be044c1
+      CT18NNLO_0000.dat: ed6801f28d2fa7b66ca29364df8125e57b473bebdc9b3f557c0c4cb886cc1501
+      CT18NNLO_0001.dat: e5f7bb62e02af4c23ef876b76e040ab5573cc713bb5e6dbdcb69681a77fe82ea
+      CT18NNLO_0002.dat: 57f9485a24b2743f618ddc064f71831b4783163b99f9d675ac03b3bc66fbb42a
+      CT18NNLO_0003.dat: b97fb9ad25eadef62f0ed9ddf1b632df798db3d441d0a8585c77222c9debaa56
+      CT18NNLO_0004.dat: f3cbc6912f287baa051fdc1ed8ea62f654c3399f09828cec81e0797109a14649
+      CT18NNLO_0005.dat: ba0de6abae992fef494b8c6ebd80c0681889014b114a29902f0708e5d78f364c
+      CT18NNLO_0006.dat: 4c0b54e652903e5092923ed620a896feb57af1eef758e2875fecb131901dfc05
+      CT18NNLO_0007.dat: d4f06ece513775d8f4f5cadeb4eeb48de7b2deb812e4bc2634e62e777a1de632
+      CT18NNLO_0008.dat: 0c36a506ca52ea2ae0b94d6e29d86266406e5e8b551f33c63b7f48d66a75bd3f
+      CT18NNLO_0009.dat: 27535312c05247eb544263a0e7a525edd45e56925852f7bb3c29465f6866c464
+      CT18NNLO_0010.dat: 593e162e7f0f88b40dc8ad898f08a7a357ed7e64c11af20e3e19bdd9baf5847d
+      CT18NNLO_0011.dat: bfc6443356133a5ee3bc474770774b0b852232272c9e2d9ef1fc55688a832499
+      CT18NNLO_0012.dat: 69a7ea87cd6d45959bdbe8d856dd87f395799004ae0a7e4871487c6cf06ea08d
+      CT18NNLO_0013.dat: e96bb6a974ab9194df4daebbe369819d1cb67ab581404bafedc10b876a31558f
+      CT18NNLO_0014.dat: 8d2f1e839e97c1acb34308d5db52ec51e89ef3b5239e8deaa51a5142c5db1e80
+      CT18NNLO_0015.dat: e26ce85ee0323363e99fb1980688cf876a8d5ff5374f26b2aeb03e75174587a4
+      CT18NNLO_0016.dat: eae2c9db205545be9c4983c6adc6c7da42e4cbbe2501af3bde57f924ce7aed44
+      CT18NNLO_0017.dat: aa7fa7d000639323e9a4450ee57f80f929d07cc830f8c0e32f467ebfbb000839
+      CT18NNLO_0018.dat: b4c1cecfda0252fa6a9b0c85f2a5232a430054f7168b83bd5b8b708d51f2c085
+      CT18NNLO_0019.dat: 47669105a1d284f8e10892e1451b6c1a9b1c664619ec4a9abd7d674fcb121cd4
+      CT18NNLO_0020.dat: 36dd70b0303aa464c000ef13596c5717eb0a4d3779806710463ec684add6d0df
+      CT18NNLO_0021.dat: e56b3a5d2f980c6cdc67c9cb4c0cf0a51a20cdd8654de95657f308416b0781f2
+      CT18NNLO_0022.dat: 57b7254fff4319a6b94fff231a07ed231f2c434d529e1ca67682138f13554083
+      CT18NNLO_0023.dat: f0f5e7eb17dd21fd8aee572c11239b57c95eafe371b82bc26382e9491394c4d6
+      CT18NNLO_0024.dat: ef402cef1e6929105122b27ca2ca82374b2cbb8afcd0312a51b3b3dca5028c1a
+      CT18NNLO_0025.dat: e4afdc3225f779087e049bf3bad0c5b1921e01ff83620dfb35fcacaaa5b8d774
+      CT18NNLO_0026.dat: c0b38d752b3fc8f6faebd91926e26ed5959fe47eef52ef7dba3947c0bf3fb9eb
+      CT18NNLO_0027.dat: f2f5b2e993cb5ba7c40240c14bd254d4f5fee6043d392ea3f7295f7b434b1e5b
+      CT18NNLO_0028.dat: fe5c3e9b378205800529a2449d81000fdffff2503628e1fe58a8b60ac1dd94e9
+      CT18NNLO_0029.dat: 060b70726168f0f0b577e48565187616104ebf519649e615b86f120adb8a16f8
+      CT18NNLO_0030.dat: 8dee4a8378da8042e8f109e654c836ab5e2eebde2c3a43fbacc5ac9294827cf6
+      CT18NNLO_0031.dat: cb9692c3a86ceb8b555f1295d927aa0704d384ac147b9708a5faeb8ecc6efe44
+      CT18NNLO_0032.dat: d2ea16a5269e9b0cb261ef56c2a3602f25b5db4ae9d156ab690545152f36596b
+      CT18NNLO_0033.dat: 7bdc09dfc1e4a586b6131125293141624557e3707f417918947527b1da033166
+      CT18NNLO_0034.dat: 53909998ae87cbf48eed20329db5a046c7959255bc39157b63a8feff5d1f7c68
+      CT18NNLO_0035.dat: 4b2021858f5dd8bd879cb5f41e674ce681ca6ff9bed89b2fab9946f6dfd09c9a
+      CT18NNLO_0036.dat: 868e81d50bb45aeb9248e3aae664d11e4cdeee1c2a69b6b4e49bf5b692697876
+      CT18NNLO_0037.dat: 6f71a429793236d0b59188c946e52183f5c532830bbb4248ac98cb151d3554e6
+      CT18NNLO_0038.dat: b16added546017045119b7ae5d3d741d494ede0f46f0ee254eabbf2b108a1fc0
+      CT18NNLO_0039.dat: 241e49b9abd579fa525f856d5afbc91d39c577608f99af295701737215b35ae2
+      CT18NNLO_0040.dat: 607519a7d23aee6a3dd8c5c9002462ad845e9e3358659ef20f106d65c14bef8d
+      CT18NNLO_0041.dat: 95f0f9a675822f8789ec2b5229656ab8e8c0eb73ce6c0ac8502f9cb4a137823d
+      CT18NNLO_0042.dat: 6450c82c66b4ed4d7914a25ecaba523de1fd214279aa69b5fa0839b58caf011b
+      CT18NNLO_0043.dat: 2f3a4d35be072f5852aef97ffd3dfefef51ecb776535b6e7e73a278a2223704f
+      CT18NNLO_0044.dat: 9628fbce5337d2ca713ff8a5730715cba02dfda548d8872dc88829774b3bb1f3
+      CT18NNLO_0045.dat: f1846a7865391d199e6aa494ebe3445e77337fbbdcc052bc45d1c6dfce2a7de2
+      CT18NNLO_0046.dat: 9008c47ca5d655a29e2791ecdb249dc5181bbdf961dae622f84c05d3c675d7bb
+      CT18NNLO_0047.dat: 9beafdea6ca618ab7a5cb391e42e416f849207fc360e90f7b824ffb410c19dea
+      CT18NNLO_0048.dat: 91ef012f9789c33a913097a352d063e791dba90ec6251ba0846518fac58b7c12
+      CT18NNLO_0049.dat: e94cf41c81db44aba5ea6905514034f9b90cae631d94ff38aa33c9e4aca759b6
+      CT18NNLO_0050.dat: 76b062e0cbe2ccd2b8e579ed96126fd6bc6bc15e62caf0c075a773b8d2752b24
+      CT18NNLO_0051.dat: c457314bd42d8d1ae7f6f4b67fa399bb72b6390048ce087554ed361f5cc9aad1
+      CT18NNLO_0052.dat: 291998da186c77a04b3bb872661f6c6eb5b43e6b48b55ec56bdb6cba2f24d2c3
+      CT18NNLO_0053.dat: 915ef4794aed2bf5f80b792a12fd292eba3c80b1567c72dfc605514df5603876
+      CT18NNLO_0054.dat: 128d9fcc0bc167da6cd635097ccbc0190362e3883c44c6f74f1c27b6fe3d312c
+      CT18NNLO_0055.dat: 52db6e3c4a17b2022c9b602a57e41f2c29a63204096822e2989c7cb7b8671f2a
+      CT18NNLO_0056.dat: 5b0c6bd10c734b195d94c4abf85b206291de2a4b6a4d987bc2355035c00e028a
+      CT18NNLO_0057.dat: 728e090222604df80173e817041e15ee4e55554761b4488f816b288fc48d7d92
+      CT18NNLO_0058.dat: 1019f7c0df4c80a79c0099cbff13aa75bf86b46e0ff404fe62a3c9390ec5b7a8
+file_sha256:
+  measurements.npz: 6fc345fae2f3b3fe9bf26e5bf4f46bca544ea460844f425686681473e33e82dd
+  PDF4LHC21_40.npz: 13f6fd02ff47d1951c405f0e9c0198addc25094e8724af91a9377bc6a081391b
+  CT18NNLO_sym.npz: b36e5d9f8bdd03f54898abb889e4b4ce5fc108f9533b9d67a282dff17f61d689

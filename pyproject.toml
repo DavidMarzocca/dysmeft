@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dysmeft"
+version = "1.0"
+description = "Likelihood for dimension-six semileptonic SMEFT operators from ATLAS and CMS high-mass Drell-Yan data"
+readme = "README.md"
+authors = [{name = "David Marzocca"}]
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CC-BY-4.0", "NOTICE.md"]
+requires-python = ">=3.11"
+keywords = ["SMEFT", "Drell-Yan", "LHC", "likelihood", "effective field theory", "parton distribution functions"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["jax>=0.4.30", "PyYAML>=6", "numpy>=1.24", "scipy>=1.11", "contourpy>=1.1"]
+
+[project.urls]
+Homepage = "https://github.com/DavidMarzocca/dysmeft"
+Repository = "https://github.com/DavidMarzocca/dysmeft"
+Issues = "https://github.com/DavidMarzocca/dysmeft/issues"
+
+[project.scripts]
+dysmeft = "dysmeft.cli:main"
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+test = ["pytest", "numpy", "scipy", "wilson>=2.5.2"]
+wcxf = ["wilson>=2.4"]
+
+[tool.setuptools]
+include-package-data = false
+packages = ["dysmeft", "dysmeft.config", "dysmeft.data"]
+package-dir = {dysmeft = "src/dysmeft", "dysmeft.config" = "config", "dysmeft.data" = "data"}
+
+[tool.setuptools.package-data]
+"dysmeft" = ["py.typed"]
+"dysmeft.config" = ["*.yaml"]
+"dysmeft.data" = ["*/*.yaml", "*/*.npz", "*/README.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

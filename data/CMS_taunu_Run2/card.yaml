@@ -1,0 +1,199 @@
+analysis_id: CMS_taunu_Run2
+experiment: CMS
+title: Search for new physics in the tau lepton plus missing transverse momentum final
+  state in proton-proton collisions at sqrt(s) = 13 TeV
+report: CMS-EXO-21-009
+arXiv: '2212.12604'
+journal: JHEP 09 (2023) 051
+HEPData:
+  record: 135472
+  inspire: ins2626189
+  version: 1
+  doi: 10.17182/hepdata.135472.v1
+  tables:
+  - Mass distribution (Figure 4)
+  - 'Simplified likelihood: Yields LQ'
+  - 'Simplified likelihood: covariance matrix'
+status: published
+kind: data
+channel_type: cc
+likelihood_type: poisson
+run: 2
+years:
+- 2016
+- 2017
+- 2018
+energy_TeV: 13.0
+luminosity_fb_m1: 138.0
+luminosity_by_year_fb_m1:
+  '2016': 36.3
+  '2017': 41.5
+  '2018': 59.8
+overlap_group: CMS_Run2_CC_tau
+shared_events_with:
+- 1807.11421 (CMS EXO-17-008, 2016 data)
+default: true
+channels:
+- tau_nu
+categories: 'Reconstructed m_T of the hadronic tau and p_T^miss, both charges, one
+  set of bins per data-taking year (2016: 18 bins from 320 GeV; 2017 and 2018: 17
+  bins each from 360 GeV), inclusive in jets'
+observables:
+- reconstructed m_T(tau_h, p_T^miss) [GeV]
+mt_edges_GeV:
+- 320.0
+- 360.0
+- 400.0
+- 440.0
+- 480.0
+- 520.0
+- 560.0
+- 600.0
+- 640.0
+- 680.0
+- 720.0
+- 760.0
+- 800.0
+- 900.0
+- 1000.0
+- 1250.0
+- 1500.0
+- 1800.0
+- 6000.0
+selection:
+  tau_h: one hadronic tau candidate with |eta| < 2.1 and p_T > 130 GeV (2016) or 190
+    GeV (2017-2018)
+  event: p_T^miss > 200 GeV; 0.7 < p_T(tau_h)/p_T^miss < 1.3; Delta phi(tau_h, p_T^miss)
+    > 2.4; no loosely identified electron or muon with p_T above about 20 GeV; no
+    second tau_h
+units:
+  observed: events
+  yields: events
+  covariance: events^2
+labels:
+- tau_2016__mT320to360
+- tau_2016__mT360to400
+- tau_2016__mT400to440
+- tau_2016__mT440to480
+- tau_2016__mT480to520
+- tau_2016__mT520to560
+- tau_2016__mT560to600
+- tau_2016__mT600to640
+- tau_2016__mT640to680
+- tau_2016__mT680to720
+- tau_2016__mT720to760
+- tau_2016__mT760to800
+- tau_2016__mT800to900
+- tau_2016__mT900to1000
+- tau_2016__mT1000to1250
+- tau_2016__mT1250to1500
+- tau_2016__mT1500to1800
+- tau_2016__mT1800to6000
+- tau_2017__mT360to400
+- tau_2017__mT400to440
+- tau_2017__mT440to480
+- tau_2017__mT480to520
+- tau_2017__mT520to560
+- tau_2017__mT560to600
+- tau_2017__mT600to640
+- tau_2017__mT640to680
+- tau_2017__mT680to720
+- tau_2017__mT720to760
+- tau_2017__mT760to800
+- tau_2017__mT800to900
+- tau_2017__mT900to1000
+- tau_2017__mT1000to1250
+- tau_2017__mT1250to1500
+- tau_2017__mT1500to1800
+- tau_2017__mT1800to6000
+- tau_2018__mT360to400
+- tau_2018__mT400to440
+- tau_2018__mT440to480
+- tau_2018__mT480to520
+- tau_2018__mT520to560
+- tau_2018__mT560to600
+- tau_2018__mT600to640
+- tau_2018__mT640to680
+- tau_2018__mT680to720
+- tau_2018__mT720to760
+- tau_2018__mT760to800
+- tau_2018__mT800to900
+- tau_2018__mT900to1000
+- tau_2018__mT1000to1250
+- tau_2018__mT1250to1500
+- tau_2018__mT1500to1800
+- tau_2018__mT1800to6000
+data_file: yields.npz
+templates:
+  PDF4LHC21_40: PDF4LHC21_40.npz
+  CT18NNLO_sym: CT18NNLO_sym.npz
+SM_composition: Per-year total background of the CMS simplified likelihood (HEPData),
+  split into W boson (rescaled), misidentified tau_h (from data), Drell-Yan, top and
+  diboson with the bin-wise fractions of the year-summed Figure 4 table.
+systematics: The published 52 x 52 covariance of the per-year background yields, used
+  as log-normal modes acting on the total expectation of each bin (one coordinate
+  per bin). It contains every CMS source, including the PDF uncertainty of the simulated
+  backgrounds and the 100% normalisation uncertainty of the misidentified-tau background;
+  years are nearly uncorrelated.
+process_labels:
+- W
+- MisID
+- DY
+- top
+- Diboson
+sources:
+- https://arxiv.org/abs/2212.12604
+- https://doi.org/10.17182/hepdata.135472.v1
+- https://cms-results.web.cern.ch/cms-results/public-results/publications/EXO-21-009/index.html
+approximations:
+- Particle-level EFT/SM ratios (MG5_aMC@NLO 3.5.3 + Pythia 8.312, CMS selection applied
+  to the visible tau_h and the neutrino p_T^miss) multiply the CMS W boson yield of
+  each year and m_T bin. Detector efficiencies, resolution, pileup and higher-order
+  corrections enter only through the CMS yields and are assumed to factorise.
+- The process split is published only for the sum of the years; its bin-wise fractions
+  are applied to each year. Summed over the years, the W yield is 0.2-0.7% below the
+  Figure 4 table (0.9934-0.9977 bin by bin), because the simplified-likelihood totals
+  are; its sharing between years follows the total background.
+- The misidentified-tau background is estimated by CMS from data with genuine tau_h
+  subtracted using SM simulation; a possible EFT contamination of that estimate is
+  neglected. Drell-Yan tau pairs, top and diboson are fixed.
+- The CMS covariance includes the PDF uncertainty of the simulated backgrounds, which
+  cannot be separated; the shared proton Hessian vector acts in addition through the
+  EFT/SM ratio (partial double counting of the W PDF uncertainty).
+- The covariance is a Gaussian summary of the CMS nuisance model (simplified likelihood,
+  background-only fit); it is applied as a multiplicative log-normal factor on the
+  total expectation, with the published yields as medians (the log-normal means are
+  higher by 1.021-1.216 per bin).
+- CMS publishes one covariance for the total background, not one per process. Because
+  the log-normal factors multiply the total expectation, an EFT change of the W yield
+  inherits the relative uncertainty of the whole background, including the normalisation
+  of the misidentified-tau_h component. The published information does not determine
+  a split of the matrix between processes, so it is applied to the total. Keeping
+  the uncertainty in absolute events of the nominal expectation (card option experimental_model='additive')
+  leaves the EFT change of the W yield without uncertainty and is not recommended
+  for this dataset.
+- 'The EFT/SM ratio of a reconstructed m_T bin is computed at particle level in the
+  same m_T range. Below the maximum of the particle-level spectrum (about 400 GeV)
+  part of the reconstructed yield comes from outside that range: the CMS W yield over
+  luminosity x particle-level cross section is 1.27 and 0.79 in the two 2016 bins
+  below 400 GeV, against 0.34-0.63 elsewhere (0.49 and 0.52 in the first 2017 and
+  2018 bins). The bins are kept: they constrain the normalisation of the misidentified-tau_h
+  background.'
+- The detector response is not folded into the EFT/SM ratio, and no nuisance coordinate
+  covers that choice.
+- Templates carry Monte Carlo statistical uncertainties (dataset guide); none enters
+  the likelihood.
+- Template events are normalised to the analytic leading-order spectrum of the generated
+  process in strata of tau charge and m_taunu, which removes the loss of low-mass
+  events caused by the unweighting tolerance of MadEvent (up to 3% for the du pair
+  below 650 GeV).
+- All experimental coordinates are independent of the other datasets.
+- Confidence regions use asymptotic profile likelihood thresholds (3.84146 in 1D,
+  5.99146 in 2D).
+file_sha256:
+  CT18NNLO_sym.npz: 3fcef90f660f37cf0dbb8b059f6272ad9ee4023c14045dc55ac3a3be2e70a3fb
+  PDF4LHC21_40.npz: 8699a1481094c1ff9e425a50dca9ed7ba34fad10f877cf3470f398486163207b
+  yields.npz: a5debe2fd92e2b9f6cc62a1c2abdb374722d504112ec0dba9c61f1d7319a1f23
+sources_sha256:
+  https://arxiv.org/pdf/2212.12604: dcba74b0082bc57a67e194092f33a3f29e48344152305f4805bfec3545ea5bd9
+  https://doi.org/10.17182/hepdata.135472.v1: 30aaeb97fee430f57a551898991b0a646eccc5f3859f449f4cdec31854f1b6dd
