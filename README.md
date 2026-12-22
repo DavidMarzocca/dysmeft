@@ -1,6 +1,6 @@
 # DYSMEFT
 
-*This repository accompanies the paper "DYSMEFT: EFT constraints from Drell–Yan tails in the AI era" (arXiv link to be added).*
+*This repository accompanies the paper "DYSMEFT: EFT constraints from Drell–Yan tails in the AI era" ([arXiv:2612.33302](https://arxiv.org/abs/2612.33302)).*
 
 **A public likelihood for dimension-six semileptonic operators from high-mass Drell–Yan data at the LHC.**
 
@@ -184,9 +184,9 @@ The tests exercise both PDF sets, check the shared PDF penalty in combinations a
 
 ## Citing
 
-If you use DYSMEFT, please [cite the software](CITATION.cff) as
+If you use DYSMEFT, please cite the accompanying paper ([CITATION.cff](CITATION.cff)):
 
-> David Marzocca, *DYSMEFT package*.
+> David Marzocca, *DYSMEFT: EFT constraints from Drell–Yan tails in the AI era*, [arXiv:2612.33302](https://arxiv.org/abs/2612.33302).
 
 Please also cite the experimental analyses that enter your fit (references in the table above) and the PDF sets used by the templates, [PDF4LHC21](https://arxiv.org/abs/2203.05506) and [CT18](https://arxiv.org/abs/1912.10053).
 

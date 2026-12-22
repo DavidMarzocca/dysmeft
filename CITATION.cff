@@ -1,13 +1,28 @@
 cff-version: 1.2.0
-message: "Please cite DYSMEFT, the analyses entering your fit and the PDF set used."
+message: "Please cite the accompanying DYSMEFT paper, the analyses entering your fit and the PDF set used."
 type: software
 title: DYSMEFT package
 version: "1.0"
+date-released: 2026-12-22
 repository-code: "https://github.com/DavidMarzocca/dysmeft"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 authors:
   - family-names: Marzocca
     given-names: David
     affiliation: INFN Trieste
+preferred-citation:
+  type: article
+  title: "DYSMEFT: EFT constraints from Drell-Yan tails in the AI era"
+  authors:
+    - family-names: Marzocca
+      given-names: David
+      affiliation: INFN Trieste
+  year: 2026
+  month: 12
+  journal: "arXiv:2612.33302"
+  doi: "10.48550/arXiv.2612.33302"
+  url: "https://arxiv.org/abs/2612.33302"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.33302"
+      description: The arXiv preprint of the paper

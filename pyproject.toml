@@ -23,6 +23,7 @@ dependencies = ["jax>=0.4.30", "PyYAML>=6", "numpy>=1.24", "scipy>=1.11", "conto
 [project.urls]
 Homepage = "https://github.com/DavidMarzocca/dysmeft"
 Repository = "https://github.com/DavidMarzocca/dysmeft"
+Paper = "https://arxiv.org/abs/2612.33302"
 Issues = "https://github.com/DavidMarzocca/dysmeft/issues"
 
 [project.scripts]
